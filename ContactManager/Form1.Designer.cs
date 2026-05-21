@@ -95,7 +95,7 @@
             this.contactsListBox.ItemHeight = 20;
             this.contactsListBox.Location = new System.Drawing.Point(388, 37);
             this.contactsListBox.Name = "contactsListBox";
-            this.contactsListBox.Size = new System.Drawing.Size(289, 244);
+            this.contactsListBox.Size = new System.Drawing.Size(343, 244);
             this.contactsListBox.TabIndex = 6;
             // 
             // addButton
