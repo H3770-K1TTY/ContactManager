@@ -36,8 +36,8 @@
             this.searchTextBox = new System.Windows.Forms.TextBox();
             this.contactsListBox = new System.Windows.Forms.ListBox();
             this.addButton = new System.Windows.Forms.Button();
-            this.Удалить = new System.Windows.Forms.Button();
-            this.Поиск = new System.Windows.Forms.Button();
+            this.removeButton = new System.Windows.Forms.Button();
+            this.searchButton = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // label1
@@ -106,32 +106,35 @@
             this.addButton.TabIndex = 7;
             this.addButton.Text = "Добавить";
             this.addButton.UseVisualStyleBackColor = true;
+            this.addButton.Click += new System.EventHandler(this.addButton_Click);
             // 
-            // Удалить
+            // removeButton
             // 
-            this.Удалить.Location = new System.Drawing.Point(190, 222);
-            this.Удалить.Name = "Удалить";
-            this.Удалить.Size = new System.Drawing.Size(127, 35);
-            this.Удалить.TabIndex = 8;
-            this.Удалить.Text = "removeButton";
-            this.Удалить.UseVisualStyleBackColor = true;
+            this.removeButton.Location = new System.Drawing.Point(190, 222);
+            this.removeButton.Name = "removeButton";
+            this.removeButton.Size = new System.Drawing.Size(127, 35);
+            this.removeButton.TabIndex = 8;
+            this.removeButton.Text = "Удалить";
+            this.removeButton.UseVisualStyleBackColor = true;
+            this.removeButton.Click += new System.EventHandler(this.removeButton_Click);
             // 
-            // Поиск
+            // searchButton
             // 
-            this.Поиск.Location = new System.Drawing.Point(115, 283);
-            this.Поиск.Name = "Поиск";
-            this.Поиск.Size = new System.Drawing.Size(127, 35);
-            this.Поиск.TabIndex = 9;
-            this.Поиск.Text = "searchButton";
-            this.Поиск.UseVisualStyleBackColor = true;
+            this.searchButton.Location = new System.Drawing.Point(115, 283);
+            this.searchButton.Name = "searchButton";
+            this.searchButton.Size = new System.Drawing.Size(127, 35);
+            this.searchButton.TabIndex = 9;
+            this.searchButton.Text = "Поиск";
+            this.searchButton.UseVisualStyleBackColor = true;
+            this.searchButton.Click += new System.EventHandler(this.searchButton_Click);
             // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Controls.Add(this.Поиск);
-            this.Controls.Add(this.Удалить);
+            this.Controls.Add(this.searchButton);
+            this.Controls.Add(this.removeButton);
             this.Controls.Add(this.addButton);
             this.Controls.Add(this.contactsListBox);
             this.Controls.Add(this.searchTextBox);
@@ -157,8 +160,8 @@
         private System.Windows.Forms.TextBox searchTextBox;
         private System.Windows.Forms.ListBox contactsListBox;
         private System.Windows.Forms.Button addButton;
-        private System.Windows.Forms.Button Удалить;
-        private System.Windows.Forms.Button Поиск;
+        private System.Windows.Forms.Button removeButton;
+        private System.Windows.Forms.Button searchButton;
     }
 }
 
